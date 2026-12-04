@@ -56,7 +56,7 @@ If this policy changes, the new version will be posted on this page with a new e
 
 ## Contact
 
-Questions about privacy: [open an issue](https://github.com/letsgobjones/Gongbu-Public/issues/new).
+Questions about privacy: bmjones91@gmail.com
 
 ---
 
@@ -118,4 +118,4 @@ Gongbu는 KIIP를 준비하는 성인을 위한 학습 도구이며 13세 미만
 
 ## 문의
 
-개인정보 관련 문의: [이슈를 등록](https://github.com/letsgobjones/Gongbu-Public/issues/new)해 주세요.
+개인정보 관련 문의: bmjones91@gmail.com

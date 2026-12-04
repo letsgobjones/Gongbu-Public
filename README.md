@@ -8,7 +8,9 @@ Gongbu has lessons, quizzes in the real test format, mock exams, and writing and
 
 ## Contact
 
-To get help or report a problem, [open an issue](https://github.com/letsgobjones/Gongbu-Public/issues/new). Please include your iPhone or iPad model, the iOS version and what you were doing when the problem happened.
+**Email:** bmjones91@gmail.com
+
+Please include your iPhone or iPad model, the iOS version and what you were doing when the problem happened.
 
 ## Frequently Asked Questions (FAQ)
 
@@ -38,7 +40,7 @@ The check runs only on the device, to keep your recording private. Some devices 
 
 ### I found a mistake in a question
 
-Thank you. [Open an issue](https://github.com/letsgobjones/Gongbu-Public/issues/new) with the chapter and the question, and it will be fixed in the next update.
+Thank you. Email the chapter and the question, and it will be fixed in the next update.
 
 ### Are the test dates official?
 
@@ -53,7 +55,9 @@ They come from the Ministry of Justice's published schedule, but dates can chang
 
 # 지원
 
-도움이 필요하거나 문제를 알리려면 [이슈를 등록](https://github.com/letsgobjones/Gongbu-Public/issues/new)해 주세요. 기기 모델, iOS 버전, 문제가 생겼을 때 하던 일을 함께 적어 주세요.
+**이메일:** bmjones91@gmail.com
+
+ 기기 모델, iOS 버전, 문제가 생겼을 때 하던 일을 함께 적어 주세요.
 
 ## 자주 묻는 질문
 
@@ -83,7 +87,7 @@ iPhone의 설정 앱에서 이름을 누르고 **구독**에서 Gongbu를 선택
 
 ### 문제에서 틀린 점을 발견했어요
 
-감사합니다. 단원과 문제를 이슈로 알려 주시면 다음 업데이트에서 고치겠습니다.
+감사합니다. 단원과 문제를 이메일로 알려 주시면 다음 업데이트에서 고치겠습니다.
 
 ### 시험 일정은 공식 일정인가요?
 

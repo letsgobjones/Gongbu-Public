@@ -34,4 +34,4 @@ These terms are effective as of 2026-12-04.
 
 **Contact**
 
-Questions about these terms: [open an issue](https://github.com/letsgobjones/Gongbu-Public/issues/new).
+Questions about these terms: bmjones91@gmail.com
